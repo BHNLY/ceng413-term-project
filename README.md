@@ -67,6 +67,10 @@ Adres, argüman yerine `API_URL` ortam değişkeniyle de verilebilir. Simülatö
 
 ## Yayınlama
 
+Repo Vercel'e bağlıdır: `main` dalına yapılan her push siteyi otomatik olarak günceller.
+
+Projeyi sıfırdan kurmak için:
+
 ```sh
 vercel link
 vercel env add DATABASE_URL production
