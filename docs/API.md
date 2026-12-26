@@ -4,7 +4,7 @@ ESP32'nin ölçümleri göndermek için kullanacağı sözleşme.
 
 ## POST /api/ingest
 
-Tam adres: `<canlı adres>/api/ingest` (yalnızca HTTPS)
+Tam adres: `https://ceng413-term-project.vercel.app/api/ingest` (yalnızca HTTPS)
 
 | Başlık | Değer |
 |---|---|

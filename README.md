@@ -2,7 +2,7 @@
 
 Bir ESP32-S3'ün 30 saniyede bir gönderdiği sıcaklık, nem (SHT31) ve partikül madde (SPS30) ölçümlerini saklayan ve tek sayfada gösteren web uygulaması.
 
-**Canlı adres:** henüz yayınlanmadı
+**Canlı adres:** https://ceng413-term-project.vercel.app
 
 ## Nasıl çalışır?
 
